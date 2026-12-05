@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "AvinashGupta101",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -120, "left": 220, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -40, "left": 300, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 30, "left": 300, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "uno:5V", "dht1:VCC", "red", [ "v20", "h0" ] ],
+    [ "uno:GND.1", "dht1:GND", "black", [ "v20", "h0" ] ],
+    [ "uno:2", "dht1:SDA", "green", [ "v0" ] ],
+    [ "uno:13", "led1:A", "orange", [ "v0" ] ],
+    [ "led1:C", "r1:1", "black", [ "v0" ] ],
+    [ "r1:2", "uno:GND.2", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
