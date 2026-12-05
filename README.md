@@ -11,16 +11,13 @@ This project reads temperature using a **DHT22 Sensor** and controls an **LED Ac
 - Jumper Wires
 
 ## 🔌 Circuit Connections
-| Component       | Arduino Pin           |
 
-| DHT22 VCC       | 5V                    |
-
-| DHT22 GND       | GND                   |
-
-| DHT22 DATA      | D2                    |
-
-| LED Anode (+)   | D13                   |
-
+| Component | Arduino Pin |
+| :--- | :--- |
+| DHT22 VCC | 5V |
+| DHT22 GND | GND |
+| DHT22 DATA | D2 |
+| LED Anode (+) | D13 |
 | LED Cathode (-) | GND via 220Ω Resistor |
 
 ## 💻 How to Run / Simulation
