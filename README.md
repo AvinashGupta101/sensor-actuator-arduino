@@ -1,2 +1,33 @@
-# sensor-actuator-arduino
-DHT22 Temperature Sensor with LED Actuator using Arduino UNO
+# Sensor & Actuator System using Arduino UNO
+
+## 📋 Project Overview
+This project reads temperature using a **DHT22 Sensor** and controls an **LED Actuator** using Arduino UNO. When temperature goes above 30°C, LED turns ON.
+
+## 🔧 Components Used
+- Arduino UNO
+- DHT22 Temperature Sensor
+- LED (Orange)
+- 220Ω Resistor
+- Jumper Wires
+
+## 🔌 Circuit Connections
+| Component       | Arduino Pin           |
+
+| DHT22 VCC       | 5V                    |
+| DHT22 GND       | GND                   |
+| DHT22 DATA      | D2                    |
+| LED Anode (+)   | D13                   |
+| LED Cathode (-) | GND via 220Ω Resistor |
+
+## 💻 How to Run / Simulation
+1. Open this repo in Wokwi
+2. Press Start Simulation
+3. Check Serial Monitor for Temperature values
+
+## 📂 Files
+- `sketch.ino` - Main Arduino Code
+- `diagram.json` - Circuit Diagram for Wokwi
+
+## 🎯 Working
+- Temp > 30°C -> LED ON
+- Temp <= 30°C -> LED OFF
