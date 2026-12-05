@@ -1,4 +1,8 @@
 # Sensor & Actuator System using Arduino UNO
+[[Open in Wokwi](https://img.shields.io/badge/Open_in_Wokwi-Click_Here-green)](https://wokwi.com/projects/482541121213886465)
+
+## 🔴 Live Simulation
+👉 [Click Here to Run Simulation](https://wokwi.com/projects/482541121213886465)
 
 ## 📋 Project Overview
 This project reads temperature using a **DHT22 Sensor** and controls an **LED Actuator** using Arduino UNO. When temperature goes above 30°C, LED turns ON.
